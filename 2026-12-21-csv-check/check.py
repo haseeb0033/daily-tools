@@ -10,7 +10,7 @@ def audit(stream, key=None):
     if not header or any(not name.strip() for name in header):
         yield "Missing or empty column name"
         return
-    if len(set(header)) != len(header):
+    if len({name.strip() for name in header}) != len(header):
         yield "Duplicate column name"
         return
     if key is not None and key not in header:

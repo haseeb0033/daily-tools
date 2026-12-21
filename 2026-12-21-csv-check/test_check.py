@@ -13,3 +13,21 @@ class AuditTests(TestCase):
         ]:
             with self.subTest(data=data):
                 self.assertEqual(len(list(audit(StringIO(data), "id"))), count)
+
+    def test_header_whitespace_collision(self):
+        self.assertEqual(list(audit(StringIO("id, id\n1,2"))), ["Duplicate column name"])
+
+    def test_cli(self):
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from subprocess import run
+        import sys
+
+        with TemporaryDirectory() as directory:
+            path = Path(directory) / "input.csv"
+            for data, status in [('\ufeffid\n1', 0), ('id\n1\n1', 1), ('id\n"open', 2)]:
+                with self.subTest(data=data):
+                    path.write_text(data, encoding="utf-8")
+                    result = run([sys.executable, str(Path(__file__).with_name("check.py")),
+                                  str(path), "--key", "id"], capture_output=True)
+                    self.assertEqual(result.returncode, status, result.stderr)

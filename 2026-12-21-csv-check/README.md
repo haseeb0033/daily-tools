@@ -11,3 +11,5 @@ Catch broken exports before importing data into a database. This local Python 3.
 Use UTF-8 comma-separated files. Quoted commas and multiline values work. Record numbers include the header. Key comparison trims surrounding whitespace and preserves case and leading zeros. Key checks store unique keys in memory.
 
 Exit codes are 0 for clean data, 1 for validation issues and 2 for read, parsing or argument errors. Run tests with `python3 -m unittest`.
+
+Header checks flag names that differ only by surrounding whitespace. Use the exact header spelling for `--key`.
