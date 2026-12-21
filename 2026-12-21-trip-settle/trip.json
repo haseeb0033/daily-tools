@@ -1,0 +1,4 @@
+[
+  {"payer": "Noor", "amount": "30.00", "for": ["Noor", "Ali", "Sam"]},
+  {"payer": "Ali", "amount": "12.00", "for": ["Ali", "Sam"]}
+]
