@@ -8,3 +8,4 @@ Small utilities for everyday tasks. Each project includes an example and tests.
 - [Trip Settle](./2026-12-21-trip-settle/) — Split shared expenses across different groups and calculate who owes whom, down to the cent.
 - [Caption Shift](./2026-12-22-caption-shift/) — Correct early or late SRT subtitles with a millisecond offset while preserving the original file.
 - [Meeting Gap](./2026-12-23-meeting-gap/) — Find shared free time and the latest possible meeting start, with optional breaks between appointments.
+- [Recipe Scale](./2026-12-24-recipe-scale/) — Resize recipes with exact fractions and combine repeated ingredients into one shopping list.
