@@ -9,3 +9,4 @@ Small utilities for everyday tasks. Each project includes an example and tests.
 - [Caption Shift](./2026-12-22-caption-shift/) — Correct early or late SRT subtitles with a millisecond offset while preserving the original file.
 - [Meeting Gap](./2026-12-23-meeting-gap/) — Find shared free time and the latest possible meeting start, with optional breaks between appointments.
 - [Recipe Scale](./2026-12-24-recipe-scale/) — Resize recipes with exact fractions and combine repeated ingredients into one shopping list.
+- [Contrast Pick](./2026-12-25-contrast-pick/) — Rank text colors against a background and check WCAG AA or AAA contrast thresholds.
