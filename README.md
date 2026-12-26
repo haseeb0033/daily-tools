@@ -10,3 +10,4 @@ Small utilities for everyday tasks. Each project includes an example and tests.
 - [Meeting Gap](./2026-12-23-meeting-gap/) — Find shared free time and the latest possible meeting start, with optional breaks between appointments.
 - [Recipe Scale](./2026-12-24-recipe-scale/) — Resize recipes with exact fractions and combine repeated ingredients into one shopping list.
 - [Contrast Pick](./2026-12-25-contrast-pick/) — Rank text colors against a background and check WCAG AA or AAA contrast thresholds.
+- [Steel Defect Review Queue](./2026-12-26-steel-review/) — Compare an ANN with a random forest and route uncertain steel fault labels to human review.
