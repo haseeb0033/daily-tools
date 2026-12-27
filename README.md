@@ -12,3 +12,4 @@ Small utilities for everyday tasks. Each project includes an example and tests.
 - [Contrast Pick](./2026-12-25-contrast-pick/) — Rank text colors against a background and check WCAG AA or AAA contrast thresholds.
 - [Steel Defect Review Queue](./2026-12-26-steel-review/) — Compare an ANN with a random forest and route uncertain steel fault labels to human review.
 - [Review Triage Lab](./2026-12-27-review-triage/) — Measure the tradeoff between Roman Urdu negative feedback recall and reviewer workload.
+- [Form Deskew](./2026-12-27-form-deskew/) — Correct tilted receipt text with local projection votes and defer inconsistent scans.
