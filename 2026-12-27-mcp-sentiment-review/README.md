@@ -1,0 +1,30 @@
+---
+title: Sentiment Evidence MCP
+emoji: 🔍
+colorFrom: blue
+colorTo: indigo
+sdk: gradio
+sdk_version: 6.34.0
+app_file: app.py
+pinned: false
+---
+# Sentiment Evidence MCP
+An AI-assisted Unit 2 practice project for the Hugging Face MCP course. A real web UI and MCP server expose an English sentiment analysis baseline (TextBlob) and a transparent review-routing lexicon. The review route abstains on mixed or unsupported input; it is not calibrated or a production classifier.
+
+**Use the interface** with a synthetic English feedback sentence. Analyze feedback shows the evidence rule; compare baseline shows TextBlob polarity, subjectivity and the review output side by side. Extract keywords supplies token counts.
+
+**MCP client:** connect to the deployed Space's `/gradio_api/mcp/` Streamable HTTP endpoint. Available tools: analyze_feedback, extract_keywords, compare_baseline. Example MCP argument: `{"text":"The service is not good."}`. Local stdio is also available via `python unit2_server.py`.
+
+Local run:
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python app.py
+```
+
+Validation: local real MCP SDK stdio calls and Gradio Streamable HTTP tool discovery/call succeeded. Feedback unit tests covered negation, mixed sentiment, unknown evidence, invalid input, keywords and TextBlob baseline. No remote LLM or paid inference needed. Public demo: do not submit private text. No benchmark accuracy claim.
+
+After starting `app.py`, run `python client_http.py --text "The service is not good."` in a second terminal. Run `python http_test.py` to verify the local HTTP integration from a single command.
+
+**Deployment status (Dec 27):** locally working; Hugging Face account's Space creation page requires a paid PRO plan for Gradio/Docker. No paid plan purchased or live Space deployment claimed.
