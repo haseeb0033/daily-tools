@@ -1,0 +1,4 @@
+gradio[mcp]==6.34.0
+textblob==0.20.1
+mcp>=1.29,<2
+httpx[socks]>=0.28,<1
