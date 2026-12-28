@@ -28,3 +28,20 @@ Validation: local real MCP SDK stdio calls and Gradio Streamable HTTP tool disco
 After starting `app.py`, run `python client_http.py --text "The service is not good."` in a second terminal. Run `python http_test.py` to verify the local HTTP integration from a single command.
 
 **Deployment status (Dec 27):** locally working; Hugging Face account's Space creation page requires a paid PRO plan for Gradio/Docker. No paid plan purchased or live Space deployment claimed.
+
+## Get started
+
+Clone the repository once, then open this project folder:
+
+```sh
+git clone https://github.com/haseeb0033/daily-tools.git
+cd daily-tools/2026-12-27-mcp-sentiment-review
+```
+
+Use Python 3.11+ and the virtual-environment setup below. For Windows PowerShell, use `.venv\\Scripts\\Activate.ps1` instead of `source`. After launching Gradio, open http://127.0.0.1:7860/ (default port). Local Gradio MCP: `http://127.0.0.1:7860/gradio_api/mcp/`. The example “The service is not good.” produces a negative lexicon label, evidence `good: -1` and total score -1. Alternative serverless setup is documented in [vercel/README.md](vercel/README.md); its endpoint differs from Gradio's.
+
+## Visual walkthrough
+
+![Sentiment Evidence MCP: Feedback input, Analyze feedback, Expected response](docs/workflow.svg)
+
+*Concept UI / source-derived example, not a screenshot.*
