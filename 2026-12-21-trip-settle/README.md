@@ -31,3 +31,18 @@ Copy [trip.json](trip.json) and edit the list. Each entry represents one purchas
 - The output is one valid settlement plan. It may take more transfers than the theoretical minimum. The tool never moves money.
 
 Run `python3 -m unittest -v` to verify the example, rounding, cancellation, split payments and input validation.
+
+## Get started
+
+Clone the repository once, then open this project folder:
+
+```sh
+git clone https://github.com/haseeb0033/daily-tools.git
+cd daily-tools/2026-12-21-trip-settle
+```
+
+## Visual walkthrough
+
+![Trip Settle: Expense JSON, Split in integer cents, Expected settlement](docs/workflow.svg)
+
+*Illustration of documented CLI example • no payment is made.*
