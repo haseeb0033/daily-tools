@@ -26,3 +26,18 @@ Copy [plan.json](plan.json). Set the shared working window and give each person 
 - Overlapping appointments are combined. The tool prints each available window once. It does not book anything.
 
 Try `node find.mjs plan.json 60` to see openings without a buffer. Invalid input exits with status 2. Run `node --test gap.test.mjs` to check the example and edge cases.
+
+## Get started
+
+Clone the repository once, then open this project folder:
+
+```sh
+git clone https://github.com/haseeb0033/daily-tools.git
+cd daily-tools/2026-12-23-meeting-gap
+```
+
+## Visual walkthrough
+
+![Meeting Gap: Busy periods, Find shared gaps, Expected windows](docs/workflow.svg)
+
+*Illustration of documented CLI example • no meeting is booked.*
