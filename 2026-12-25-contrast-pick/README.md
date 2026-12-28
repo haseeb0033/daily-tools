@@ -36,3 +36,18 @@ Large means at least 18 pt regular or 14 pt bold. Use opaque sRGB colors on soli
 Exit status 0 means at least one candidate passes, 1 means none pass and 2 indicates invalid input. To check a required pair in CI, supply exactly one candidate.
 
 Run `python3 -m unittest -v` from this directory.
+
+## Get started
+
+Clone the repository once, then open this project folder:
+
+```sh
+git clone https://github.com/haseeb0033/daily-tools.git
+cd daily-tools/2026-12-25-contrast-pick
+```
+
+## Visual walkthrough
+
+![Contrast Pick: Colors, Compute WCAG ratio, Expected output](docs/workflow.svg)
+
+*Illustration of documented CLI example, not full accessibility audit.*
