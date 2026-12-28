@@ -29,3 +29,18 @@ Use a new output filename each time. Existing files are never overwritten. Cues 
 This corrects a constant offset. If the gap grows throughout playback, check the video and subtitle frame rates. Output uses UTF-8 and LF line endings.
 
 Run `python3 -m unittest -v` from this directory to test timing, multilingual text and file protection.
+
+## Get started
+
+Clone the repository once, then open this project folder:
+
+```sh
+git clone https://github.com/haseeb0033/daily-tools.git
+cd daily-tools/2026-12-22-caption-shift
+```
+
+## Visual walkthrough
+
+![Caption Shift: SRT input, Shift timestamps, Expected output](docs/workflow.svg)
+
+*Illustration of documented CLI example, not a screenshot.*
