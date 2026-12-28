@@ -32,3 +32,18 @@ The hybrid found 24 more negatives with 41 fewer priority rows. Only 875 of thos
 4. The demo separately routes empty or unseen vectors to manual inspection. Reported metrics measure the score policy before that safeguard. Alias collisions, mixed scripts, sarcasm and shifts from general comments to shop feedback need local evaluation.
 
 **Source** — Zareen Sharf (2017), [Roman Urdu Data Set](https://doi.org/10.24432/C58325), UCI, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Normalization and aggregate evaluation as described above. No corpus rows or trained weights are distributed. OpenAI Codex assisted implementation, execution and documentation. Six automated tests include a full retraining check. No deployment.
+
+## Get started
+
+Clone the repository once, then open this project folder:
+
+```sh
+git clone https://github.com/haseeb0033/daily-tools.git
+cd daily-tools/2026-12-27-review-triage
+```
+
+## Visual walkthrough
+
+![Review Triage Lab: Synthetic feedback, TF-IDF + logistic regression, Documented example](docs/workflow.svg)
+
+*Illustrative workflow • scores from README regression example, not new evaluation.*
