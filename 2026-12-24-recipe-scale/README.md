@@ -34,3 +34,18 @@ Use positive whole numbers for serving counts. Blank lines and comments starting
 Amounts scale linearly. Adjust indivisible items such as eggs by hand. The tool leaves the input file untouched.
 
 Run `python3 -m unittest -v` to check the command, arithmetic and input validation.
+
+## Get started
+
+Clone the repository once, then open this project folder:
+
+```sh
+git clone https://github.com/haseeb0033/daily-tools.git
+cd daily-tools/2026-12-24-recipe-scale
+```
+
+## Visual walkthrough
+
+![Recipe Scale: Recipe text, Exact fractions, Expected output](docs/workflow.svg)
+
+*Illustration of documented CLI example, not a screenshot.*
