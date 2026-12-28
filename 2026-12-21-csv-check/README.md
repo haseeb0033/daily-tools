@@ -13,3 +13,18 @@ Use UTF-8 comma-separated files. Quoted commas and multiline values work. Record
 Exit codes are 0 for clean data, 1 for validation issues and 2 for read, parsing or argument errors. Run tests with `python3 -m unittest`.
 
 Header checks flag names that differ only by surrounding whitespace. Use the exact header spelling for `--key`.
+
+## Get started
+
+Clone the repository once, then open this project folder:
+
+```sh
+git clone https://github.com/haseeb0033/daily-tools.git
+cd daily-tools/2026-12-21-csv-check
+```
+
+## Visual walkthrough
+
+![CSV Check: CSV file, Validate input, Expected terminal output](docs/workflow.svg)
+
+*Illustration of documented CLI example, not a screenshot.*
