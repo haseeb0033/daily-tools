@@ -38,3 +38,17 @@ The error is the absolute sum of injected rotation and proposed correction. Five
 **Limits** — Repeated layout and digitally rotated text make this a controlled check. It establishes neither real camera accuracy nor OCR improvement. Curved receipts, perspective, handwriting, mixed orientations and decorative lines can fool consensus. Check results manually. A field evaluation would need varied devices and stores, labeled angles and OCR transcripts.
 
 **Demo** — Show the shaded receipt beside its correction. Explain how three bands vote. Run the conflicting-band test to show why a page can go to manual inspection. OpenAI Codex assisted the implementation, tests and documentation.
+
+## Get started
+
+Clone the collection and open this project folder before running the commands above:
+
+```sh
+git clone https://github.com/haseeb0033/daily-tools.git
+cd daily-tools/2026-12-27-form-deskew
+python -m venv .venv
+source .venv/bin/activate
+# Windows PowerShell instead: .venv\\Scripts\\Activate.ps1
+```
+
+Then follow the local installation and run instructions above. The existing image is part of the documented synthetic demonstration; the evaluation is not a field-performance guarantee.
