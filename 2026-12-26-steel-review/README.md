@@ -46,3 +46,17 @@ One split cannot establish reliability across mills or production lots. No coil 
 M. Buscema, S. Terzi and W. Tastle (2010), [Steel Plates Faults](https://doi.org/10.24432/C5J88N), UCI Machine Learning Repository, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The pipeline converts one-hot targets to indices and publishes aggregate results. The archive order is Pastry, Z_Scratch, K_Scatch, Stains, Dirtiness, Bumps, Other_Faults. K_Scatch follows the original archive spelling. Synthetic examples were excluded from training and evaluation.
 
 OpenAI Codex assisted with implementation, documentation, testing and running the experiment. This is a reproducible portfolio study, with no claim of industrial deployment.
+
+## Get started
+
+Clone the collection and open this project folder before running the commands above:
+
+```sh
+git clone https://github.com/haseeb0033/daily-tools.git
+cd daily-tools/2026-12-26-steel-review
+python -m venv .venv
+source .venv/bin/activate
+# Windows PowerShell instead: .venv\\Scripts\\Activate.ps1
+```
+
+Then follow the local installation and run instructions above. The existing image is part of the documented synthetic demonstration; the evaluation is not a field-performance guarantee.
