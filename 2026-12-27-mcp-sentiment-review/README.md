@@ -13,7 +13,7 @@ An AI-assisted Unit 2 practice project for the Hugging Face MCP course. A real w
 
 **Use the interface** with a synthetic English feedback sentence. Analyze feedback shows the evidence rule; compare baseline shows TextBlob polarity, subjectivity and the review output side by side. Extract keywords supplies token counts.
 
-**MCP client:** connect to the deployed Space's `/gradio_api/mcp/` Streamable HTTP endpoint. Available tools: analyze_feedback, extract_keywords, compare_baseline. Example MCP argument: `{"text":"The service is not good."}`. Local stdio is also available via `python unit2_server.py`.
+**MCP client:** connect locally to the Gradio `/gradio_api/mcp/` Streamable HTTP endpoint, or remotely to the Vercel endpoint `https://sentiment-mcp-hosted.vercel.app/api/mcp`. Available tools: analyze_feedback, extract_keywords, compare_baseline. Example MCP argument: `{"text":"The service is not good."}`. Local stdio is also available via `python unit2_server.py`.
 
 Local run:
 ```bash
@@ -27,7 +27,7 @@ Validation: local real MCP SDK stdio calls and Gradio Streamable HTTP tool disco
 
 After starting `app.py`, run `python client_http.py --text "The service is not good."` in a second terminal. Run `python http_test.py` to verify the local HTTP integration from a single command.
 
-**Deployment status (Dec 27):** locally working; Hugging Face account's Space creation page requires a paid PRO plan for Gradio/Docker. No paid plan purchased or live Space deployment claimed.
+**Deployment status:** local Gradio implementation verified; the free Vercel alternative is deployed at [Sentiment MCP](https://sentiment-mcp-hosted.vercel.app/) with Streamable HTTP at `/api/mcp`. No paid Hugging Face Space deployed. [Public MCPServers.org listing](https://mcpservers.org/servers/sentiment-mcp-hosted-vercel-app) approved Dec 30, 2026. Directory inclusion is not an endorsement or a course credential.
 
 ## Get started
 
