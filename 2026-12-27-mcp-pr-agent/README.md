@@ -1,6 +1,8 @@
 # PR Agent MCP Review Lab — Unit 3 practice
 AI-assisted original project aligned with Unit 3's PR review, CI and team notification workflows. This is a safe learning implementation, not an official exam submission. The public stateless live demo exposes 4 tools, 2 resources and 1 prompt on /api/mcp. It recommends review templates from file paths, can read public GitHub PR file metadata (bounded, no token or writes), and drafts a team notification using caller-supplied CI facts. The local FastAPI webhook receiver verifies real GitHub-style HMAC signatures and SQLite deduplicates deliveries; test fixtures are synthetic. There is no public webhook receiver or real Slack/PR write in the hosted demo, because those need authorization and secure durable infrastructure.
 
+**Public directory listing (approved Dec 30, 2026):** [PR Agent MCP on MCPServers.org](https://mcpservers.org/servers/pr-agent-mcp-hosted-vercel-app) · [Hosted demo](https://pr-agent-mcp-hosted.vercel.app/) · Streamable HTTP: `https://pr-agent-mcp-hosted.vercel.app/api/mcp`. Directory inclusion is not an endorsement or a course credential.
+
 Local: pip install -r requirements.txt uvicorn; uvicorn main:app --port 8000. To test actual MCP discovery, use Streamable HTTP at http://127.0.0.1:8000/api/mcp. Try recommend_pr_template with changed_files ["models/train.py","evaluation/heldout.py"]; list resources and prompts, then preview_team_notification. For real external notifications or PR actions, add secure authentication, durable webhook store, and explicit human approval. Do not submit confidential paths to public hosts.
 
 ## Get started
