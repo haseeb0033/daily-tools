@@ -1,4 +1,4 @@
-import {steelPredict,urduPredict} from './model.mjs';
+import {steelPredict,urduPredict} from './model.mjs?v=2624c5d';
 import {gaps} from './core/gap.mjs';
 const $=id=>document.getElementById(id);
 const opts={
