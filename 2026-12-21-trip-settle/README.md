@@ -46,3 +46,7 @@ cd daily-tools/2026-12-21-trip-settle
 ![Trip Settle: Expense JSON, Split in integer cents, Expected settlement](docs/workflow.svg)
 
 *Illustration of documented CLI example • no payment is made.*
+
+## Working browser demo
+
+[Open live demo](https://haseeb0033.github.io/daily-tools/#trip) — genuine local browser computation; no sign-in. Default inputs are invented. Preserve all documented limitations. Python-based tools download the pinned Pyodide runtime first; AI demos run derived model inference locally.

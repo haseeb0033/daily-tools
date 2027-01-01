@@ -56,3 +56,17 @@ Python utilities use Python 3.8+ (standard library); the ML/CV studies use Pytho
 
 - [Sentiment Evidence MCP](./2026-12-27-mcp-sentiment-review/) — Inspect transparent English sentiment and an abstention-based review route.
 - [Read-only PR Agent](./2026-12-27-mcp-pr-agent/) — Recommend review templates and preview caller-supplied CI notifications without sending them.
+
+## Live interactive demos
+
+- [2026-12-26-steel-review](https://haseeb0033.github.io/daily-tools/#steel)
+- [2026-12-27-review-triage](https://haseeb0033.github.io/daily-tools/#urdu)
+- [2026-12-27-form-deskew](https://haseeb0033.github.io/daily-tools/#deskew)
+- [2026-12-21-csv-check](https://haseeb0033.github.io/daily-tools/#csv)
+- [2026-12-21-trip-settle](https://haseeb0033.github.io/daily-tools/#trip)
+- [2026-12-22-caption-shift](https://haseeb0033.github.io/daily-tools/#caption)
+- [2026-12-23-meeting-gap](https://haseeb0033.github.io/daily-tools/#meeting)
+- [2026-12-24-recipe-scale](https://haseeb0033.github.io/daily-tools/#recipe)
+- [2026-12-25-contrast-pick](https://haseeb0033.github.io/daily-tools/#contrast)
+
+All nine routes were exercised using invented examples. Existing MCP services retain their deployed links.

@@ -31,7 +31,7 @@ The hybrid found 24 more negatives with 41 fewer priority rows. Only 875 of thos
 3. Fit vocabulary, IDF and logistic regression on training data only. Both use word unigrams and bigrams. The hybrid adds within-word character 3–5 grams. Select each cutoff from validation negatives to retain at least 85% including ties. Evaluate on the same test rows. Confusion rows are truth, columns predictions, ordered Negative, Neutral, Positive.
 4. The demo separately routes empty or unseen vectors to manual inspection. Reported metrics measure the score policy before that safeguard. Alias collisions, mixed scripts, sarcasm and shifts from general comments to shop feedback need local evaluation.
 
-**Source** — Zareen Sharf (2017), [Roman Urdu Data Set](https://doi.org/10.24432/C58325), UCI, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Normalization and aggregate evaluation as described above. No corpus rows or trained weights are distributed. OpenAI Codex assisted implementation, execution and documentation. Six automated tests include a full retraining check. No deployment.
+**Source** — Zareen Sharf (2017), [Roman Urdu Data Set](https://doi.org/10.24432/C58325), UCI, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Normalization and aggregate evaluation as described above. No corpus rows or trained weights are distributed. OpenAI Codex assisted implementation, execution and documentation. Six automated tests include a full retraining check. Training evaluation remains offline.
 
 ## Get started
 
@@ -47,3 +47,7 @@ cd daily-tools/2026-12-27-review-triage
 ![Review Triage Lab: Synthetic feedback, TF-IDF + logistic regression, Documented example](docs/workflow.svg)
 
 *Illustrative workflow • scores from README regression example, not new evaluation.*
+
+## Working browser demo
+
+[Open live demo](https://haseeb0033.github.io/daily-tools/#urdu) — genuine local browser computation; no sign-in. Default inputs are invented. Preserve all documented limitations. Python-based tools download the pinned Pyodide runtime first; AI demos run derived model inference locally.

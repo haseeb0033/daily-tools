@@ -60,3 +60,7 @@ source .venv/bin/activate
 ```
 
 Then follow the local installation and run instructions above. The existing image is part of the documented synthetic demonstration; the evaluation is not a field-performance guarantee.
+
+## Working browser demo
+
+[Open live demo](https://haseeb0033.github.io/daily-tools/#steel) — genuine local browser computation; no sign-in. Default inputs are invented. Preserve all documented limitations. Python-based tools download the pinned Pyodide runtime first; AI demos run derived model inference locally.

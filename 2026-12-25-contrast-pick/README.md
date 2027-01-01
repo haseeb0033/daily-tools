@@ -51,3 +51,7 @@ cd daily-tools/2026-12-25-contrast-pick
 ![Contrast Pick: Colors, Compute WCAG ratio, Expected output](docs/workflow.svg)
 
 *Illustration of documented CLI example, not full accessibility audit.*
+
+## Working browser demo
+
+[Open live demo](https://haseeb0033.github.io/daily-tools/#contrast) — genuine local browser computation; no sign-in. Default inputs are invented. Preserve all documented limitations. Python-based tools download the pinned Pyodide runtime first; AI demos run derived model inference locally.

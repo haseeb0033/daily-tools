@@ -41,3 +41,7 @@ cd daily-tools/2026-12-23-meeting-gap
 ![Meeting Gap: Busy periods, Find shared gaps, Expected windows](docs/workflow.svg)
 
 *Illustration of documented CLI example • no meeting is booked.*
+
+## Working browser demo
+
+[Open live demo](https://haseeb0033.github.io/daily-tools/#meeting) — genuine local browser computation; no sign-in. Default inputs are invented. Preserve all documented limitations. Python-based tools download the pinned Pyodide runtime first; AI demos run derived model inference locally.

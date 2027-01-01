@@ -28,3 +28,7 @@ cd daily-tools/2026-12-21-csv-check
 ![CSV Check: CSV file, Validate input, Expected terminal output](docs/workflow.svg)
 
 *Illustration of documented CLI example, not a screenshot.*
+
+## Working browser demo
+
+[Open live demo](https://haseeb0033.github.io/daily-tools/#csv) — genuine local browser computation; no sign-in. Default inputs are invented. Preserve all documented limitations. Python-based tools download the pinned Pyodide runtime first; AI demos run derived model inference locally.
