@@ -1,0 +1,4 @@
+X_Minimum,X_Maximum,Y_Minimum,Y_Maximum,Pixels_Areas,X_Perimeter,Y_Perimeter,Sum_of_Luminosity,Minimum_of_Luminosity,Maximum_of_Luminosity,Length_of_Conveyer,TypeOfSteel_A300,TypeOfSteel_A400,Steel_Plate_Thickness,Edges_Index,Empty_Index,Square_Index,Outside_X_Index,Edges_X_Index,Edges_Y_Index,Outside_Global_Index,LogOfAreas,Log_X_Index,Log_Y_Index,Orientation_Index,Luminosity_Index,SigmoidOfAreas
+200,210,80000,80020,100,20,25,10000,72,130,1500,1,0,80,0.27,0.5,0.5,0.0067,0.5,0.8,1,2,1,1.301,0.5,-0.22,0.35
+200,210,80000,80020,100,20,25,10000,72,130,1500,1,1,80,0.27,0.5,0.5,0.0067,0.5,0.8,1,2,1,1.301,0.5,-0.22,0.35
+100,510,90000,90010,2800,600,44,190000,20,120,1650,0,1,40,0.37,0.317,0.024,0.248,0.683,0.227,0,3.447,2.613,1,-0.976,-0.47,1
