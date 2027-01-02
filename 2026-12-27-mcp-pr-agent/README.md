@@ -5,6 +5,10 @@ AI-assisted original project aligned with Unit 3's PR review, CI and team notifi
 
 Local: pip install -r requirements.txt uvicorn; uvicorn main:app --port 8000. To test actual MCP discovery, use Streamable HTTP at http://127.0.0.1:8000/api/mcp. Try recommend_pr_template with changed_files ["models/train.py","evaluation/heldout.py"]; list resources and prompts, then preview_team_notification. For real external notifications or PR actions, add secure authentication, durable webhook store, and explicit human approval. Do not submit confidential paths to public hosts.
 
+[![PR Agent MCP on AllMCPs](https://allmcps.com/api/badge/pr-agent-mcp?style=directory)](https://allmcps.com/mcp/pr-agent-mcp)
+
+AllMCPs approved this listing on Jan 2, 2027; the directory reports a live MCP handshake with four tools. Directory listing and tool discovery do not establish security certification or ownership verification.
+
 ## Get started
 
 Clone the repository once, then open this project folder:
