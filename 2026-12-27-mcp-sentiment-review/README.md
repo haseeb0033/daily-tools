@@ -29,6 +29,8 @@ After starting `app.py`, run `python client_http.py --text "The service is not g
 
 **Deployment status:** local Gradio implementation verified; the free Vercel alternative is deployed at [Sentiment MCP](https://sentiment-mcp-hosted.vercel.app/) with Streamable HTTP at `/api/mcp`. No paid Hugging Face Space deployed. [Public MCPServers.org listing](https://mcpservers.org/servers/sentiment-mcp-hosted-vercel-app) approved Dec 30, 2026. Directory inclusion is not an endorsement or a course credential.
 
+[Sentiment MCP on AllMCPs](https://allmcps.com/mcp/sentiment-mcp) — submitted for review Jan 2, 2027. The directory reports a live MCP handshake with three tools; listing approval and ownership verification are pending.
+
 ## Get started
 
 Clone the repository once, then open this project folder:
